@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arya Foundation & Rehabilitation Center | Nasha Mukti Kendra, Sundargarh</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter, Playfair Display & Noto Sans Oriya -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Oriya:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tealHeal: '#0f766e',
+                        tealDark: '#115e59',
+                        sageLight: '#ecfdf5',
+                        sageSoft: '#d1fae5',
+                        warmWhite: '#fafaf9',
+                        amberAccent: '#d97706',
+                        amberHover: '#b45309',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans Oriya', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                        odia: ['Noto Sans Oriya', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fafaf9;
+            color: #334155;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #ecfdf5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0f766e;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-slate-700 selection:bg-tealHeal selection:text-white">
+
+    <!-- 1. Top Helpline Bar -->
+    <div class="bg-tealDark text-white text-xs sm:text-sm py-2.5 px-4 border-b border-teal-800/40">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2 text-center sm:text-left">
+                <span class="relative flex h-2.5 w-2.5 shrink-0">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+                </span>
+                <span>
+                    <strong>24/7 Confidential Helpline</strong> • Open Mon–Sun (<span class="font-odia">୨୪ ଘଣ୍ଟା ଖୋଲା ରହେ</span>)
+                </span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+919776074998" class="inline-flex items-center gap-1.5 font-semibold text-amber-300 hover:text-white transition">
+                    <i data-lucide="phone-call" class="w-4 h-4"></i>
+                    <span>097760 74998</span>
+                </a>
+                <a href="https://wa.me/919776074998?text=Hello%20Arya%20Foundation%2C%20I%20need%20confidential%20information%20about%20rehabilitation." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white px-3 py-1 rounded-full text-xs font-semibold transition">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                    <span>WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Sticky Navbar -->
+    <header class="sticky top-0 z-50 bg-warmWhite/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo / Name -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-tealHeal text-white flex items-center justify-center shadow-md group-hover:bg-tealDark transition shrink-0">
+                        <i data-lucide="heart-handshake" class="w-6 h-6 text-amber-300"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-serif text-lg sm:text-xl font-bold text-tealDark leading-tight tracking-tight">Arya Foundation</h1>
+                        <p class="text-[11px] uppercase tracking-wider text-tealHeal font-semibold">& Rehabilitation Center</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-7 text-sm font-medium">
+                    <a href="#home" class="text-slate-600 hover:text-tealHeal transition">Home</a>
+                    <a href="#about" class="text-slate-600 hover:text-tealHeal transition">About</a>
+                    <a href="#services" class="text-slate-600 hover:text-tealHeal transition">Services</a>
+                    <a href="#process" class="text-slate-600 hover:text-tealHeal transition">Process</a>
+                    <a href="#contact" class="text-slate-600 hover:text-tealHeal transition">Contact</a>
+                </nav>
+
+                <!-- Language Toggle & Call Now CTA -->
+                <div class="hidden md:flex items-center gap-3">
+                    <button id="lang-toggle" type="button" class="px-3 py-1.5 rounded-full border border-tealHeal/30 bg-sageLight text-tealDark text-xs font-semibold hover:bg-sageSoft transition flex items-center gap-1.5" title="Highlight Odia or English">
+                        <i data-lucide="languages" class="w-3.5 h-3.5"></i>
+                        <span id="lang-label">EN / ଓଡ଼ିଆ</span>
+                    </button>
+                    <a href="tel:+919776074998" class="bg-tealHeal hover:bg-tealDark text-white px-5 py-2.5 rounded-full font-semibold text-sm shadow-md hover:shadow-lg transition flex items-center gap-2">
+                        <i data-lucide="phone" class="w-4 h-4 text-amber-300"></i>
+                        Call Now
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-xl text-tealDark hover:bg-sageLight transition focus:outline-none" aria-label="Toggle Menu">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="#home" class="mobile-link block px-3 py-2.5 rounded-xl text-slate-700 hover:bg-sageLight font-medium">Home</a>
+            <a href="#about" class="mobile-link block px-3 py-2.5 rounded-xl text-slate-700 hover:bg-sageLight font-medium">About Us (ଆମ ବିଷୟରେ)</a>
+            <a href="#services" class="mobile-link block px-3 py-2.5 rounded-xl text-slate-700 hover:bg-sageLight font-medium">Services</a>
+            <a href="#process" class="mobile-link block px-3 py-2.5 rounded-xl text-slate-700 hover:bg-sageLight font-medium">4-Step Process</a>
+            <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-xl text-slate-700 hover:bg-sageLight font-medium">Contact</a>
+            <a href="tel:+919776074998" class="mt-3 block w-full text-center bg-tealHeal text-white px-4 py-3 rounded-xl font-semibold shadow-md flex items-center justify-center gap-2">
+                <i data-lucide="phone-call" class="w-4 h-4 text-amber-300"></i> Call 097760 74998
+            </a>
+        </div>
+    </header>
+
+    <!-- 3. Hero Section -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-br from-sageLight via-warmWhite to-white py-14 sm:py-20 lg:py-24">
+        <div class="absolute top-0 right-0 -mr-24 -mt-24 w-96 h-96 rounded-full bg-tealHeal/5 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-24 -mb-24 w-80 h-80 rounded-full bg-amberAccent/10 blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Text -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-tealHeal/20 text-tealDark text-xs sm:text-sm font-semibold shadow-sm">
+                        <i data-lucide="shield-check" class="w-4 h-4 text-amberAccent"></i>
+                        <span>Nasha Mukti Kendra • Kirei, Sundargarh, Odisha</span>
+                    </div>
+
+                    <h2 class="font-serif text-3xl sm:text-5xl lg:text-[3.35rem] font-bold text-slate-900 leading-tight">
+                        A New Beginning Towards a <span class="text-tealHeal">Healthy, Addiction-Free</span> Life
+                    </h2>
+
+                    <!-- Odia Subtitle -->
+                    <p class="font-odia text-base sm:text-lg font-semibold text-tealDark bg-sageSoft/70 inline-block px-4 py-2 rounded-2xl border border-tealHeal/15">
+                        ଆର୍ଯ୍ୟ ଫାଉଣ୍ଡେସନ & ରିହାବିଲିଟେସନ ସେଣ୍ଟର — ସୁସ୍ଥ ଓ ନିଶାମୁକ୍ତ ଜୀବନର ଏକ ନୂଆ ଆରମ୍ଭ।
+                    </p>
+
+                    <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        At Arya Foundation & Rehabilitation Center in Kandabahal, Kerai (Kirei), we provide compassionate, confidential, and structured de-addiction care to help individuals and families reclaim hope and dignity.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+                        <a href="#contact" class="bg-tealHeal hover:bg-tealDark text-white px-7 py-4 rounded-2xl font-semibold shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2">
+                            <i data-lucide="calendar-heart" class="w-5 h-5 text-amber-300"></i>
+                            Book Free Consultation
+                        </a>
+                        <a href="tel:+919776074998" class="bg-white hover:bg-sageLight text-tealDark border-2 border-tealHeal/25 px-7 py-4 rounded-2xl font-semibold transition flex items-center justify-center gap-2 shadow-sm">
+                            <i data-lucide="phone-call" class="w-5 h-5 text-amberAccent"></i>
+                            Call 097760 74998
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Clean Visual Card (24/7 Care, Confidentiality & Location) -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-100 relative overflow-hidden">
+                        <div class="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-tealHeal via-emerald-500 to-amberAccent"></div>
+                        
+                        <div class="flex items-center justify-between mb-6">
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-amberAccent">Always Here For You</p>
+                                <h3 class="font-serif text-2xl font-bold text-slate-900">Center Snapshot</h3>
+                            </div>
+                            <div class="w-12 h-12 rounded-2xl bg-sageLight text-tealHeal flex items-center justify-center">
+                                <i data-lucide="sparkles" class="w-6 h-6"></i>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4 p-4 rounded-2xl bg-sageLight/70 border border-sageSoft">
+                                <div class="w-10 h-10 rounded-xl bg-tealHeal text-white flex items-center justify-center shrink-0">
+                                    <i data-lucide="clock" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm">24/7 Care & Support</h4>
+                                    <p class="text-xs text-slate-600 mt-0.5">Open Monday to Sunday, 24 Hours</p>
+                                    <p class="font-odia text-xs text-tealDark font-medium mt-0.5">ସୋମବାର ଠାରୁ ରବିବାର, ୨୪ ଘଣ୍ଟା ଖୋଲା ରହେ।</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4 p-4 rounded-2xl bg-warmWhite border border-slate-200/70">
+                                <div class="w-10 h-10 rounded-xl bg-amberAccent text-white flex items-center justify-center shrink-0">
+                                    <i data-lucide="lock" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm">100% Confidential</h4>
+                                    <p class="text-xs text-slate-600 mt-0.5">Every call, enquiry, and treatment stays strictly private and respectful.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4 p-4 rounded-2xl bg-warmWhite border border-slate-200/70">
+                                <div class="w-10 h-10 rounded-xl bg-tealDark text-white flex items-center justify-center shrink-0">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 text-sm">Location</h4>
+                                    <p class="text-xs text-slate-600 mt-0.5">Kandabahal, Kerai (Kirei), Sundargarh, Odisha 770073</p>
+                                    <p class="font-odia text-xs text-tealDark font-medium mt-0.5">କନ୍ଦାବାହାଲ, କେରେଇ (କିରେଇ), ସୁନ୍ଦରଗଡ଼, ଓଡ଼ିଶା - ୭୭୦୦୭୩</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs text-slate-500 font-medium">Immediate admission guidance</span>
+                            <a href="tel:+919776074998" class="text-sm font-bold text-tealHeal hover:text-amberAccent transition flex items-center gap-1">
+                                Call Now <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Trust Stats Strip -->
+    <section class="bg-tealHeal text-white py-10 sm:py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+                <div class="p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15">
+                    <div class="flex justify-center mb-2 text-amber-300">
+                        <i data-lucide="heart-pulse" class="w-7 h-7"></i>
+                    </div>
+                    <p class="font-bold text-lg sm:text-xl">24/7 Support</p>
+                    <p class="text-xs sm:text-sm text-emerald-100">Medical & Care Support</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15">
+                    <div class="flex justify-center mb-2 text-amber-300">
+                        <i data-lucide="shield-check" class="w-7 h-7"></i>
+                    </div>
+                    <p class="font-bold text-lg sm:text-xl">100% Confidential</p>
+                    <p class="text-xs sm:text-sm text-emerald-100">Private & Dignified Care</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15">
+                    <div class="flex justify-center mb-2 text-amber-300">
+                        <i data-lucide="users" class="w-7 h-7"></i>
+                    </div>
+                    <p class="font-bold text-lg sm:text-xl">Experienced Team</p>
+                    <p class="text-xs sm:text-sm text-emerald-100">Counsellors & Staff</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15">
+                    <div class="flex justify-center mb-2 text-amber-300">
+                        <i data-lucide="map-pinned" class="w-7 h-7"></i>
+                    </div>
+                    <p class="font-bold text-lg sm:text-xl">Sundargarh, Odisha</p>
+                    <p class="text-xs sm:text-sm text-emerald-100">Kandabahal, Kerai (770073)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. About Us Section (Bilingual) -->
+    <section id="about" class="py-16 sm:py-24 bg-warmWhite">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Image/Card -->
+                <div class="lg:col-span-5">
+                    <div class="rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-white">
+                        <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=900&q=80" 
+                             alt="Calm and supportive rehabilitation environment" 
+                             class="w-full h-80 sm:h-96 object-cover"
+                             onerror="this.src='https://placehold.co/800x600/0f766e/ffffff?text=Arya+Foundation+Sundargarh'">
+                    </div>
+                </div>
+
+                <!-- Right Bilingual Content -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-tealHeal font-semibold uppercase tracking-wider text-xs sm:text-sm">
+                        <i data-lucide="leaf" class="w-4 h-4"></i> About Us / ଆମ ବିଷୟରେ
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 leading-tight">
+                        Helping Individuals Overcome Addiction & Rebuild Their Lives
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed text-base">
+                        <strong>Arya Foundation & Rehabilitation Center</strong> in Kirei (Kerai), Sundargarh is dedicated to providing a safe, peaceful, and supportive residential environment for people struggling with alcohol and substance addiction. We treat every resident with empathy, respect, and personalized care so they can recover physically, mentally, and emotionally.
+                    </p>
+
+                    <!-- Odia Summary Block -->
+                    <div class="bg-sageLight border-l-4 border-tealHeal rounded-r-2xl p-5 sm:p-6 shadow-sm odia-block transition-all">
+                        <div class="flex items-center gap-2 mb-2 text-tealDark font-bold font-odia text-base">
+                            <i data-lucide="info" class="w-5 h-5 text-amberAccent"></i>
+                            ଆର୍ଯ୍ୟ ଫାଉଣ୍ଡେସନ & ରିହାବିଲିଟେସନ ସେଣ୍ଟର (ଓଡ଼ିଆ ସୂଚନା)
+                        </div>
+                        <p class="font-odia text-slate-700 text-sm sm:text-base leading-relaxed">
+                            କନ୍ଦାବାହାଲ, କେରେଇ (କିରେଇ), ସୁନ୍ଦରଗଡ଼, ଓଡ଼ିଶା - ୭୭୦୦୭୩ ଠାରେ ଅବସ୍ଥିତ ଏହି କେନ୍ଦ୍ରଟି ନିଶା ମୁକ୍ତି, ପରାମର୍ଶ ଏବଂ ସୁସ୍ଥ ଜୀବନଯାପନ ପାଇଁ ସହାୟତା ପ୍ରଦାନ କରେ। ଆମର ଲକ୍ଷ୍ୟ ହେଉଛି ଏକ ନିରାପଦ ଓ ସକାରାତ୍ମକ ପରିବେଶ ମଧ୍ୟରେ ପ୍ରତ୍ୟେକ ବ୍ୟକ୍ତିଙ୍କୁ ନିଶାମୁକ୍ତ କରି ତାଙ୍କ ପରିବାର ସହ ଏକ ସୁନ୍ଦର ଭବିଷ୍ୟତ ଗଢ଼ିବାରେ ସାହାଯ୍ୟ କରିବା।
+                        </p>
+                        <p class="font-odia text-xs sm:text-sm font-semibold text-tealDark mt-3">
+                            ସମୟ: ସୋମବାର ଠାରୁ ରବିବାର ପର୍ଯ୍ୟନ୍ତ, ୨୪ ଘଣ୍ଟା ଖୋଲା ରହେ।
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Our Services Grid -->
+    <section id="services" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                <span class="text-tealHeal font-semibold uppercase tracking-wider text-xs sm:text-sm">Our Services</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900">Holistic De-addiction & Recovery Care</h2>
+                <p class="text-slate-600 text-sm sm:text-base">Structured programs combining compassionate support, counseling, and healthy daily routines.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Service 1 -->
+                <div class="bg-warmWhite rounded-3xl p-7 border border-slate-200/70 hover:border-tealHeal/40 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-sageLight text-tealHeal flex items-center justify-center mb-5 group-hover:bg-tealHeal group-hover:text-white transition">
+                        <i data-lucide="stethoscope" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Detoxification Support</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Safe, supervised support to help manage withdrawal symptoms comfortably as the body begins to heal from alcohol or substance dependence.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-warmWhite rounded-3xl p-7 border border-slate-200/70 hover:border-tealHeal/40 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-sageLight text-tealHeal flex items-center justify-center mb-5 group-hover:bg-tealHeal group-hover:text-white transition">
+                        <i data-lucide="message-square-heart" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Individual & Group Counseling</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        One-on-one therapy and supportive peer group sessions to address emotional triggers, build confidence, and encourage lasting change.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-warmWhite rounded-3xl p-7 border border-slate-200/70 hover:border-tealHeal/40 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-sageLight text-tealHeal flex items-center justify-center mb-5 group-hover:bg-tealHeal group-hover:text-white transition">
+                        <i data-lucide="sun" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Yoga & Meditation Therapy</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Daily yoga, breathing exercises (pranayama), and mindfulness practices to restore inner peace, discipline, and mental clarity.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-warmWhite rounded-3xl p-7 border border-slate-200/70 hover:border-tealHeal/40 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-sageLight text-tealHeal flex items-center justify-center mb-5 group-hover:bg-tealHeal group-hover:text-white transition">
+                        <i data-lucide="users-round" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Family Counseling & Support</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Guiding family members on how to rebuild trust, communicate effectively, and support their loved one during and after recovery.
+                    </p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-warmWhite rounded-3xl p-7 border border-slate-200/70 hover:border-tealHeal/40 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-sageLight text-tealHeal flex items-center justify-center mb-5 group-hover:bg-tealHeal group-hover:text-white transition">
+                        <i data-lucide="shield" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Relapse Prevention</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Practical coping strategies, stress management tools, and personalized action plans to maintain sobriety long after leaving the center.
+                    </p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-warmWhite rounded-3xl p-7 border border-slate-200/70 hover:border-tealHeal/40 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 rounded-2xl bg-sageLight text-tealHeal flex items-center justify-center mb-5 group-hover:bg-tealHeal group-hover:text-white transition">
+                        <i data-lucide="home" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Safe Residential Care</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Clean, calm, and structured accommodation with round-the-clock supervision, nutritious meals, and a respectful community atmosphere.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. 4-Step Recovery Process -->
+    <section id="process" class="py-16 sm:py-24 bg-sageLight">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                <span class="text-tealHeal font-semibold uppercase tracking-wider text-xs sm:text-sm">4-Step Recovery Process</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900">Your Path to a Better Tomorrow</h2>
+                <p class="text-slate-600 text-sm sm:text-base">Simple, private, and compassionate guidance from your very first phone call.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Step 1 -->
+                <div class="bg-white rounded-3xl p-6 shadow-md border border-sageSoft relative">
+                    <div class="w-11 h-11 rounded-2xl bg-tealHeal text-amber-300 font-serif font-bold text-xl flex items-center justify-center mb-4">
+                        1
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Confidential Consultation</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Call or WhatsApp us privately to discuss your situation and ask any questions without judgment.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-white rounded-3xl p-6 shadow-md border border-sageSoft relative">
+                    <div class="w-11 h-11 rounded-2xl bg-tealHeal text-amber-300 font-serif font-bold text-xl flex items-center justify-center mb-4">
+                        2
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Assessment & Admission</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">A gentle evaluation helps us understand individual needs and arrange smooth, dignified admission.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-white rounded-3xl p-6 shadow-md border border-sageSoft relative">
+                    <div class="w-11 h-11 rounded-2xl bg-tealHeal text-amber-300 font-serif font-bold text-xl flex items-center justify-center mb-4">
+                        3
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Structured Healing & Therapy</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Daily routines combining counseling, yoga, meditation, peer support, and healthy living.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-white rounded-3xl p-6 shadow-md border border-sageSoft relative">
+                    <div class="w-11 h-11 rounded-2xl bg-tealHeal text-amber-300 font-serif font-bold text-xl flex items-center justify-center mb-4">
+                        4
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-lg mb-2">Aftercare & Reintegration</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Ongoing family guidance and relapse prevention support to thrive back in everyday life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Contact & Enquiry Section -->
+    <section id="contact" class="py-16 sm:py-24 bg-warmWhite">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <!-- Left Side: Full Address, Phone, Hours, Call/WhatsApp -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="text-tealHeal font-semibold uppercase tracking-wider text-xs sm:text-sm">Contact Us / ଯୋଗାଯୋଗ</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-1">We Are Here 24 Hours a Day</h2>
+                        <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+                            Reach out for yourself or a loved one. One confidential phone call can be the first step toward lasting recovery.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- Address Card -->
+                        <div class="flex items-start gap-4 bg-white p-5 rounded-2xl shadow-sm border border-slate-200/70">
+                            <div class="w-11 h-11 rounded-xl bg-sageLight text-tealHeal flex items-center justify-center shrink-0">
+                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Full Address</p>
+                                <p class="text-sm font-semibold text-slate-900 mt-0.5">
+                                    Arya Foundation & Rehabilitation Center<br>
+                                    Kandabahal, Kerai (Kirei), Sundargarh, Odisha 770073
+                                </p>
+                                <p class="font-odia text-xs sm:text-sm font-medium text-tealDark mt-2">
+                                    ଆର୍ଯ୍ୟ ଫାଉଣ୍ଡେସନ & ରିହାବିଲିଟେସନ ସେଣ୍ଟର<br>
+                                    କନ୍ଦାବାହାଲ, କେରେଇ (କିରେଇ), ସୁନ୍ଦରଗଡ଼, ଓଡ଼ିଶା - ୭୭୦୦୭୩
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Phone Card -->
+                        <div class="flex items-start gap-4 bg-white p-5 rounded-2xl shadow-sm border border-slate-200/70">
+                            <div class="w-11 h-11 rounded-xl bg-sageLight text-tealHeal flex items-center justify-center shrink-0">
+                                <i data-lucide="phone-call" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-slate-400">24/7 Helpline Number</p>
+                                <a href="tel:+919776074998" class="text-xl font-bold text-tealHeal hover:text-amberAccent transition block mt-0.5">
+                                    097760 74998
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Hours Card -->
+                        <div class="flex items-start gap-4 bg-white p-5 rounded-2xl shadow-sm border border-slate-200/70">
+                            <div class="w-11 h-11 rounded-xl bg-sageLight text-tealHeal flex items-center justify-center shrink-0">
+                                <i data-lucide="clock" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Opening Hours</p>
+                                <p class="text-sm font-semibold text-slate-900 mt-0.5">Open 24 Hours (Monday to Sunday)</p>
+                                <p class="font-odia text-xs text-tealDark font-medium mt-0.5">ସୋମବାର ଠାରୁ ରବିବାର ପର୍ଯ୍ୟନ୍ତ, ୨୪ ଘଣ୍ଟା ଖୋଲା ରହେ।</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Direct Call & WhatsApp Buttons -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                        <a href="tel:+919776074998" class="bg-tealHeal hover:bg-tealDark text-white font-bold py-3.5 px-5 rounded-2xl shadow-md transition flex items-center justify-center gap-2">
+                            <i data-lucide="phone" class="w-4 h-4 text-amber-300"></i> Call 097760 74998
+                        </a>
+                        <a href="https://wa.me/919776074998?text=Hello%20Arya%20Foundation%2C%20I%20would%20like%20to%20enquire%20about%20de-addiction%20support." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-5 rounded-2xl shadow-md transition flex items-center justify-center gap-2">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp Chat
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Side: Interactive Enquiry Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-slate-100">
+                        <h3 class="font-serif text-2xl font-bold text-slate-900">Request a Confidential Callback</h3>
+                        <p class="text-sm text-slate-500 mt-1 mb-6">Your details are strictly confidential. Our care team will contact you promptly.</p>
+
+                        <form id="enquiry-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="name" class="block text-sm font-semibold text-slate-700 mb-1.5">Full Name *</label>
+                                    <input type="text" id="name" required placeholder="Enter your name"
+                                           class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tealHeal focus:ring-2 focus:ring-tealHeal/20 outline-none transition">
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-sm font-semibold text-slate-700 mb-1.5">Phone Number *</label>
+                                    <input type="tel" id="phone" required placeholder="e.g., 97760 74998"
+                                           class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tealHeal focus:ring-2 focus:ring-tealHeal/20 outline-none transition">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="support" class="block text-sm font-semibold text-slate-700 mb-1.5">Support Needed</label>
+                                <select id="support" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tealHeal focus:ring-2 focus:ring-tealHeal/20 outline-none transition bg-white">
+                                    <option value="Detoxification Support">Detoxification Support</option>
+                                    <option value="Alcohol / Substance De-addiction">Alcohol / Substance De-addiction</option>
+                                    <option value="Individual & Group Counseling">Individual & Group Counseling</option>
+                                    <option value="Family Counseling & Support">Family Counseling & Support</option>
+                                    <option value="Safe Residential Care & Admission">Safe Residential Care & Admission</option>
+                                    <option value="General Enquiry">General Enquiry</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-sm font-semibold text-slate-700 mb-1.5">Message (Optional)</label>
+                                <textarea id="message" rows="4" placeholder="Tell us how we can help you or your family member..."
+                                          class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-tealHeal focus:ring-2 focus:ring-tealHeal/20 outline-none transition resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-tealHeal hover:bg-tealDark text-white font-bold py-4 rounded-xl shadow-md hover:shadow-lg transition flex items-center justify-center gap-2">
+                                <i data-lucide="send" class="w-4 h-4 text-amber-300"></i>
+                                Submit Confidential Enquiry
+                            </button>
+                        </form>
+
+                        <!-- Inline Confirmation Message (No browser alerts) -->
+                        <div id="form-success" class="hidden mt-6 p-5 rounded-2xl bg-sageLight border border-tealHeal/30 text-tealDark">
+                            <div class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-6 h-6 text-tealHeal shrink-0 mt-0.5"></i>
+                                <div>
+                                    <h4 class="font-bold text-base">Thank you! Your enquiry has been received.</h4>
+                                    <p class="text-sm text-slate-700 mt-1">
+                                        Our team at Arya Foundation & Rehabilitation Center will call you back confidentially on <span id="confirm-phone" class="font-semibold"></span>. For urgent help, please call <a href="tel:+919776074998" class="font-bold underline">097760 74998</a>.
+                                    </p>
+                                    <p class="font-odia text-xs font-semibold text-tealDark mt-2">
+                                        ଆପଣଙ୍କ ଅନୁରୋଧ ଗ୍ରହଣ କରାଯାଇଛି। ଆମର ଟିମ୍ ଶୀଘ୍ର ଆପଣଙ୍କ ସହ ଯୋଗାଯୋଗ କରିବେ।
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Footer -->
+    <footer class="bg-tealDark text-slate-200 pt-14 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/15">
+                <!-- Brand & Odia Tagline -->
+                <div class="space-y-3">
+                    <h3 class="font-serif text-2xl font-bold text-white">Arya Foundation</h3>
+                    <p class="text-xs uppercase tracking-widest text-amber-300 font-semibold">& Rehabilitation Center</p>
+                    <p class="font-odia text-sm text-emerald-100 leading-relaxed pt-1">
+                        ଆର୍ଯ୍ୟ ଫାଉଣ୍ଡେସନ & ରିହାବିଲିଟେସନ ସେଣ୍ଟର — ଏହି କେନ୍ଦ୍ରଟି ନିଶା ମୁକ୍ତି, ପରାମର୍ଶ ଏବଂ ସୁସ୍ଥ ଜୀବନଯାପନ ପାଇଁ ସହାୟତା ପ୍ରଦାନ କରେ।
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-amber-300 transition">Home</a></li>
+                        <li><a href="#about" class="hover:text-amber-300 transition">About Us</a></li>
+                        <li><a href="#services" class="hover:text-amber-300 transition">Our Services</a></li>
+                        <li><a href="#process" class="hover:text-amber-300 transition">4-Step Process</a></li>
+                        <li><a href="#contact" class="hover:text-amber-300 transition">Contact & Enquiry</a></li>
+                    </ul>
+                </div>
+
+                <!-- Location & Phone -->
+                <div class="space-y-3">
+                    <h4 class="text-white font-semibold mb-2">Location & Helpline</h4>
+                    <p class="text-sm text-emerald-100/90 leading-relaxed">
+                        Kandabahal, Kerai (Kirei),<br>
+                        Sundargarh, Odisha 770073
+                    </p>
+                    <p class="font-odia text-xs text-emerald-200/90">
+                        କନ୍ଦାବାହାଲ, କେରେଇ (କିରେଇ), ସୁନ୍ଦରଗଡ଼, ଓଡ଼ିଶା - ୭୭୦୦୭୩
+                    </p>
+                    <a href="tel:+919776074998" class="inline-flex items-center gap-2 text-lg font-bold text-amber-300 hover:text-white transition pt-1">
+                        <i data-lucide="phone-call" class="w-5 h-5"></i> 097760 74998
+                    </a>
+                    <p class="text-xs text-emerald-200/80">Open 24 Hours • Monday to Sunday</p>
+                </div>
+            </div>
+
+            <div class="pt-6 text-center text-xs text-emerald-100/70">
+                © 2026 Arya Foundation & Rehabilitation Center, Sundargarh, Odisha. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Mobile WhatsApp Button -->
+    <a href="https://wa.me/919776074998" target="_blank" rel="noopener noreferrer" 
+       aria-label="Chat on WhatsApp"
+       class="fixed bottom-5 right-5 z-40 w-14 h-14 bg-emerald-600 hover:bg-emerald-500 text-white rounded-full shadow-2xl flex items-center justify-center transition hover:scale-110">
+        <i data-lucide="message-circle" class="w-7 h-7"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Subtle Language Highlight Toggle (scrolls to Odia info / highlights Odia blocks)
+        const langToggle = document.getElementById('lang-toggle');
+        const odiaBlocks = document.querySelectorAll('.odia-block');
+        let odiaHighlighted = false;
+
+        langToggle.addEventListener('click', () => {
+            odiaHighlighted = !odiaHighlighted;
+            odiaBlocks.forEach(block => {
+                if (odiaHighlighted) {
+                    block.classList.add('ring-2', 'ring-amberAccent', 'bg-sageSoft');
+                    block.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                } else {
+                    block.classList.remove('ring-2', 'ring-amberAccent', 'bg-sageSoft');
+                }
+            });
+        });
+
+        // Enquiry Form Handling (Inline confirmation box, no alert())
+        const enquiryForm = document.getElementById('enquiry-form');
+        const formSuccess = document.getElementById('form-success');
+        const confirmPhone = document.getElementById('confirm-phone');
+
+        enquiryForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const phoneVal = document.getElementById('phone').value.trim();
+            confirmPhone.textContent = phoneVal || 'your number';
+            formSuccess.classList.remove('hidden');
+            enquiryForm.reset();
+            formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+    </script>
+</body>
+</html>
